@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\helpers\\statisticshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\helpers\\statisticshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\entities\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\entities\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\helpers\\generatesampledatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\helpers\\generatesampledatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|c:\\users\\nijat\\source\\repos\\c#_intro\\university_management_system_consoleapp\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E2DB7EF-3F61-4777-A8F8-A676CAB509DE}|University_Management_System_ConsoleApp\\University_Management_System_ConsoleApp.csproj|solutionrelative:university_management_system_consoleapp\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenerateSampleDataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Helpers\\GenerateSampleDataHelper.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Helpers\\GenerateSampleDataHelper.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Helpers\\GenerateSampleDataHelper.cs",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Helpers\\GenerateSampleDataHelper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T21:09:11.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StatisticsHelper.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Helpers\\StatisticsHelper.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Helpers\\StatisticsHelper.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Helpers\\StatisticsHelper.cs*",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Helpers\\StatisticsHelper.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:15:52.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Administrator.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Administrator.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Entities\\Administrator.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Administrator.cs",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Entities\\Administrator.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwB8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:27:54.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Teacher.cs",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Entities\\Teacher.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:27:28.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Student.cs",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Entities\\Student.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwBkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:26:48.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Person.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Entities\\Person.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Entities\\Person.cs",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Entities\\Person.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:26:26.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "University_Management_System_ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\nijat\\source\\repos\\C#_Intro\\University_Management_System_ConsoleApp\\Program.cs",
+              "RelativeToolTip": "University_Management_System_ConsoleApp\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwEEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:24:50.428Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

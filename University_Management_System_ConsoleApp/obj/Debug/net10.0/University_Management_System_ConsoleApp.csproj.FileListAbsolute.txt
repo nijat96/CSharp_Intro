@@ -1,0 +1,14 @@
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.AssemblyInfo.cs
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\bin\Debug\net10.0\University_Management_System_ConsoleApp.exe
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\bin\Debug\net10.0\University_Management_System_ConsoleApp.deps.json
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\bin\Debug\net10.0\University_Management_System_ConsoleApp.runtimeconfig.json
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\bin\Debug\net10.0\University_Management_System_ConsoleApp.dll
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\bin\Debug\net10.0\University_Management_System_ConsoleApp.pdb
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.dll
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\refint\University_Management_System_ConsoleApp.dll
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.pdb
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\University_Management_System_ConsoleApp.genruntimeconfig.cache
+C:\Users\nijat\source\repos\C#_Intro\University_Management_System_ConsoleApp\obj\Debug\net10.0\ref\University_Management_System_ConsoleApp.dll
